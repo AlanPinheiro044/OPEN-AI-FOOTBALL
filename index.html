@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ Futebol AI - Análise Tática Inteligente</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">⚽</span>
+                    <div class="logo-text">
+                        <h1>Futebol AI</h1>
+                        <span class="tagline">Análise Tática Inteligente</span>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <span class="status-badge" id="status-badge">
+                        <span class="status-dot"></span>
+                        Online
+                    </span>
+                    <button class="btn-icon" id="theme-toggle" title="Alternar tema">🌙</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main">
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <nav class="nav">
+                    <button class="nav-item active" data-section="live">
+                        <span class="nav-icon">🔴</span>
+                        <span>Ao Vivo</span>
+                    </button>
+                    <button class="nav-item" data-section="today">
+                        <span class="nav-icon">📅</span>
+                        <span>Hoje</span>
+                    </button>
+                    <button class="nav-item" data-section="standings">
+                        <span class="nav-icon">🏆</span>
+                        <span>Classificação</span>
+                    </button>
+                    <button class="nav-item" data-section="scorers">
+                        <span class="nav-icon">⚽</span>
+                        <span>Artilheiros</span>
+                    </button>
+                    <button class="nav-item" data-section="chat">
+                        <span class="nav-icon">💬</span>
+                        <span>Chat IA</span>
+                    </button>
+                </nav>
+
+                <div class="sidebar-footer">
+                    <div class="api-status">
+                        <span class="api-label">API-Football</span>
+                        <span class="api-indicator" id="api-indicator">●</span>
+                    </div>
+                    <p class="version">v1.0.0</p>
+                </div>
+            </aside>
+
+            <!-- Content Area -->
+            <div class="content">
+                <!-- Live Matches Section -->
+                <section class="section active" id="section-live">
+                    <div class="section-header">
+                        <h2>🔴 Jogos ao Vivo</h2>
+                        <button class="btn-refresh" id="refresh-live" title="Atualizar">
+                            <span class="refresh-icon">🔄</span>
+                        </button>
+                    </div>
+                    <div class="matches-grid" id="live-matches">
+                        <div class="loading">
+                            <div class="spinner"></div>
+                            <p>Carregando jogos ao vivo...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Today's Matches Section -->
+                <section class="section" id="section-today">
+                    <div class="section-header">
+                        <h2>📅 Jogos de Hoje</h2>
+                        <span class="date-badge" id="today-date"></span>
+                    </div>
+                    <div class="matches-list" id="today-matches">
+                        <div class="loading">
+                            <div class="spinner"></div>
+                            <p>Carregando agenda do dia...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Standings Section -->
+                <section class="section" id="section-standings">
+                    <div class="section-header">
+                        <h2>🏆 Classificações</h2>
+                        <select class="league-select" id="league-select">
+                            <option value="brasileirao">🇧🇷 Brasileirão</option>
+                            <option value="premier_league">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</option>
+                            <option value="la_liga">🇪🇸 La Liga</option>
+                            <option value="serie_a">🇮🇹 Serie A</option>
+                            <option value="bundesliga">🇩🇪 Bundesliga</option>
+                            <option value="ligue_1">🇫🇷 Ligue 1</option>
+                            <option value="champions_league">🏆 Champions League</option>
+                        </select>
+                    </div>
+                    <div class="standings-table" id="standings-table">
+                        <div class="loading">
+                            <div class="spinner"></div>
+                            <p>Carregando classificação...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Top Scorers Section -->
+                <section class="section" id="section-scorers">
+                    <div class="section-header">
+                        <h2>⚽ Artilheiros</h2>
+                        <select class="league-select" id="scorers-league-select">
+                            <option value="brasileirao">🇧🇷 Brasileirão</option>
+                            <option value="premier_league">🏴󠁧󠁢󠁥󠁮󠁧󠁿 Premier League</option>
+                            <option value="la_liga">🇪🇸 La Liga</option>
+                            <option value="serie_a">🇮🇹 Serie A</option>
+                            <option value="bundesliga">🇩🇪 Bundesliga</option>
+                            <option value="ligue_1">🇫🇷 Ligue 1</option>
+                        </select>
+                    </div>
+                    <div class="scorers-list" id="scorers-list">
+                        <div class="loading">
+                            <div class="spinner"></div>
+                            <p>Carregando artilheiros...</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Chat Section -->
+                <section class="section" id="section-chat">
+                    <div class="section-header">
+                        <h2>💬 Chat com a IA</h2>
+                        <span class="ai-badge">🤖 GPT-4o</span>
+                    </div>
+                    <div class="chat-container">
+                        <div class="chat-messages" id="chat-messages">
+                            <div class="message bot">
+                                <div class="message-avatar">🤖</div>
+                                <div class="message-content">
+                                    <div class="message-bubble">
+                                        <p>Olá, torcedor! ⚽</p>
+                                        <p>Sou sua IA de futebol. Posso te ajudar com:</p>
+                                        <ul class="feature-list">
+                                            <li>🔴 Análise de jogos ao vivo</li>
+                                            <li>🧠 Insights táticos profundos</li>
+                                            <li>🔮 Previsões de resultados</li>
+                                            <li>👤 Scouting de jogadores</li>
+                                            <li>⚔️ Comparações históricas</li>
+                                            <li>🎮 Dicas de fantasy/cartola</li>
+                                        </ul>
+                                        <p class="hint">💡 <strong>Dica:</strong> Clique em um jogo ao vivo para análise automática!</p>
+                                    </div>
+                                    <span class="message-time">Agora</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="chat-input-area">
+                            <div class="input-wrapper">
+                                <input 
+                                    type="text" 
+                                    id="chat-input" 
+                                    placeholder="Pergunte sobre futebol..."
+                                    autocomplete="off"
+                                >
+                                <button class="btn-send" id="btn-send" title="Enviar">
+                                    <span>➤</span>
+                                </button>
+                            </div>
+                            <div class="quick-actions">
+                                <button class="quick-btn" data-prompt="Quem vai ganhar o Brasileirão?">🏆 Brasileirão</button>
+                                <button class="quick-btn" data-prompt="Analise o jogo do Palmeiras">🔴 Palmeiras</button>
+                                <button class="quick-btn" data-prompt="Melhor formação do futebol">🧠 Tática</button>
+                                <button class="quick-btn" data-prompt="Compare Messi e CR7">⚔️ GOAT</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Match Analysis Modal -->
+    <div class="modal" id="match-modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">Análise da Partida</h3>
+                <button class="btn-close" id="modal-close">✕</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Analisando partida...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+{
+  "brasileirao": [
+    {
+      "player": {
+        "id": 1,
+        "name": "Pedro",
+        "photo": "https://media.api-sports.io/football/players/1.png"
+      },
+      "statistics": [
+        {
+          "team": {
+            "name": "Flamengo"
+          },
+          "league": {
+            "name": "Brasileirão Série A"
+          },
+          "games": {
+            "appearences": 10
+          },
+          "goals": {
+            "total": 8
+          }
+        }
+      ]
+    },
+    {
+      "player": {
+        "id": 2,
+        "name": "Endrick",
+        "photo": "https://media.api-sports.io/football/players/2.png"
+      },
+      "statistics": [
+        {
+          "team": {
+            "name": "Palmeiras"
+          },
+          "league": {
+            "name": "Brasileirão Série A"
+          },
+          "games": {
+            "appearences": 10
+          },
+          "goals": {
+            "total": 7
+          }
+        }
+      ]
+    },
+    {
+      "player": {
+        "id": 3,
+        "name": "Calleri",
+        "photo": "https://media.api-sports.io/football/players/3.png"
+      },
+      "statistics": [
+        {
+          "team": {
+            "name": "São Paulo"
+          },
+          "league": {
+            "name": "Brasileirão Série A"
+          },
+          "games": {
+            "appearences": 10
+          },
+          "goals": {
+            "total": 6
+          }
+        }
+      ]
+    },
+    {
+      "player": {
+        "id": 4,
+        "name": "Tiquinho Soares",
+        "photo": "https://media.api-sports.io/football/players/4.png"
+      },
+      "statistics": [
+        {
+          "team": {
+            "name": "Botafogo"
+          },
+          "league": {
+            "name": "Brasileirão Série A"
+          },
+          "games": {
+            "appearences": 10
+          },
+          "goals": {
+            "total": 5
+          }
+        }
+      ]
+    },
+    {
+      "player": {
+        "id": 5,
+        "name": "Yuri Alberto",
+        "photo": "https://media.api-sports.io/football/players/5.png"
+      },
+      "statistics": [
+        {
+          "team": {
+            "name": "Corinthians"
+          },
+          "league": {
+            "name": "Brasileirão Série A"
+          },
+          "games": {
+            "appearences": 10
+          },
+          "goals": {
+            "total": 5
+          }
+        }
+      ]
+    }
+  ]
+}

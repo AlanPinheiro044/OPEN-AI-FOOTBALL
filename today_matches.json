@@ -1,0 +1,206 @@
+[
+  {
+    "fixture": {
+      "id": 1035034,
+      "referee": "Wilton Pereira Sampaio",
+      "timezone": "UTC",
+      "date": "2026-06-04T19:00:00+00:00",
+      "timestamp": 1751281200,
+      "periods": {
+        "first": 1751281200,
+        "second": null
+      },
+      "venue": {
+        "id": 224,
+        "name": "Allianz Parque",
+        "city": "São Paulo"
+      },
+      "status": {
+        "long": "First Half",
+        "short": "1H",
+        "elapsed": 32
+      }
+    },
+    "league": {
+      "id": 71,
+      "name": "Brasileirão Série A",
+      "country": "Brazil",
+      "logo": "https://media.api-sports.io/football/leagues/71.png",
+      "flag": "https://media.api-sports.io/flags/br.svg",
+      "season": 2026,
+      "round": "Regular Season - 10"
+    },
+    "teams": {
+      "home": {
+        "id": 121,
+        "name": "Palmeiras",
+        "logo": "https://media.api-sports.io/football/teams/121.png",
+        "winner": null
+      },
+      "away": {
+        "id": 127,
+        "name": "Flamengo",
+        "logo": "https://media.api-sports.io/football/teams/127.png",
+        "winner": null
+      }
+    },
+    "goals": {
+      "home": 1,
+      "away": 0
+    },
+    "score": {
+      "halftime": {
+        "home": 1,
+        "away": 0
+      },
+      "fulltime": {
+        "home": null,
+        "away": null
+      },
+      "extratime": {
+        "home": null,
+        "away": null
+      },
+      "penalty": {
+        "home": null,
+        "away": null
+      }
+    }
+  },
+  {
+    "fixture": {
+      "id": 1035035,
+      "referee": "Raphael Claus",
+      "timezone": "UTC",
+      "date": "2026-06-04T19:30:00+00:00",
+      "timestamp": 1751283000,
+      "periods": {
+        "first": 1751283000,
+        "second": null
+      },
+      "venue": {
+        "id": 233,
+        "name": "Neo Química Arena",
+        "city": "São Paulo"
+      },
+      "status": {
+        "long": "First Half",
+        "short": "1H",
+        "elapsed": 15
+      }
+    },
+    "league": {
+      "id": 71,
+      "name": "Brasileirão Série A",
+      "country": "Brazil",
+      "logo": "https://media.api-sports.io/football/leagues/71.png",
+      "flag": "https://media.api-sports.io/flags/br.svg",
+      "season": 2026,
+      "round": "Regular Season - 10"
+    },
+    "teams": {
+      "home": {
+        "id": 131,
+        "name": "Corinthians",
+        "logo": "https://media.api-sports.io/football/teams/131.png",
+        "winner": null
+      },
+      "away": {
+        "id": 124,
+        "name": "São Paulo",
+        "logo": "https://media.api-sports.io/football/teams/124.png",
+        "winner": null
+      }
+    },
+    "goals": {
+      "home": 0,
+      "away": 0
+    },
+    "score": {
+      "halftime": {
+        "home": 0,
+        "away": 0
+      },
+      "fulltime": {
+        "home": null,
+        "away": null
+      },
+      "extratime": {
+        "home": null,
+        "away": null
+      },
+      "penalty": {
+        "home": null,
+        "away": null
+      }
+    }
+  },
+  {
+    "fixture": {
+      "id": 1035036,
+      "referee": null,
+      "timezone": "UTC",
+      "date": "2026-06-04T21:00:00+00:00",
+      "timestamp": 1751288400,
+      "periods": {
+        "first": null,
+        "second": null
+      },
+      "venue": {
+        "id": 220,
+        "name": "Maracanã",
+        "city": "Rio de Janeiro"
+      },
+      "status": {
+        "long": "Not Started",
+        "short": "NS",
+        "elapsed": null
+      }
+    },
+    "league": {
+      "id": 71,
+      "name": "Brasileirão Série A",
+      "country": "Brazil",
+      "logo": "https://media.api-sports.io/football/leagues/71.png",
+      "flag": "https://media.api-sports.io/flags/br.svg",
+      "season": 2026,
+      "round": "Regular Season - 10"
+    },
+    "teams": {
+      "home": {
+        "id": 127,
+        "name": "Flamengo",
+        "logo": "https://media.api-sports.io/football/teams/127.png",
+        "winner": null
+      },
+      "away": {
+        "id": 126,
+        "name": "São Paulo",
+        "logo": "https://media.api-sports.io/football/teams/126.png",
+        "winner": null
+      }
+    },
+    "goals": {
+      "home": null,
+      "away": null
+    },
+    "score": {
+      "halftime": {
+        "home": null,
+        "away": null
+      },
+      "fulltime": {
+        "home": null,
+        "away": null
+      },
+      "extratime": {
+        "home": null,
+        "away": null
+      },
+      "penalty": {
+        "home": null,
+        "away": null
+      }
+    }
+  }
+]
